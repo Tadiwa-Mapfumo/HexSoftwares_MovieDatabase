@@ -13,10 +13,6 @@ A modern desktop application built using Java Swing and MySQL to manage a list o
 - 🔙 Back button in both Add and Edit forms for easy navigation
 - 💾 MySQL integration for persistent storage
 
-## 📸 Screenshots
-
-> *(Add your screenshots here showing the dashboard, add/edit forms, etc.)*
-
 ## 🛠️ Tech Stack
 
 - **Language:** Java (Swing)
